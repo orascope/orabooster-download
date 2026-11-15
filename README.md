@@ -36,7 +36,7 @@ OraBooster 는 Oracle 데이터베이스 성능 진단·튜닝 도구입니다 (
 각 릴리즈 설명에 파일의 SHA-256 값이 적혀 있습니다. PowerShell 에서 다음으로 비교할 수 있습니다.
 
 ```powershell
-Get-FileHash .\OraBooster_setup_3.10.2_x64.exe -Algorithm SHA256
+Get-FileHash .\OraBooster_setup_<버전>_x64.exe -Algorithm SHA256
 ```
 
 ## 문의
