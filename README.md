@@ -7,10 +7,7 @@ OraBooster 는 Oracle 데이터베이스 성능 진단·튜닝 도구입니다 (
 
 **[최신 버전 받기](https://github.com/orascope/orabooster-download/releases/latest)**
 
-| 파일 | 용도 |
-|---|---|
-| `OraBooster_setup_<버전>_x64.exe` | 설치 프로그램 (권장) |
-| `OraBooster_<버전>_x64.zip` | 압축 파일. 원하는 폴더에 풀어 `OraBooster.exe` 실행 |
+릴리즈 페이지에서 `OraBooster_setup_<버전>_x64.exe` (설치 프로그램) 를 받아 실행하세요.
 
 릴리즈 페이지 아래쪽의 "Source code" 링크는 GitHub 가 자동으로 붙이는 것으로, 이 안내문만 들어 있습니다.
 
