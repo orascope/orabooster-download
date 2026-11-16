@@ -41,7 +41,7 @@ Get-FileHash .\OraBooster_setup_<version>_x64.exe -Algorithm SHA256
 
 ## Contact
 
-<http://www.orascope.net>
+<https://www.orascope.net>
 
 ---
 
