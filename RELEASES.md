@@ -10,3 +10,4 @@ Installer releases of OraBooster (x64). Release notes and SHA-256 are on each re
 | 3.11.0 | 2026-11-20 | https://github.com/orascope/orabooster-download/releases/tag/v3.11.0 |
 | 3.12.0 | 2026-11-22 | https://github.com/orascope/orabooster-download/releases/tag/v3.12.0 |
 | 3.12.1 | 2026-11-24 | https://github.com/orascope/orabooster-download/releases/tag/v3.12.1 |
+| 3.13.0 | 2026-11-29 | https://github.com/orascope/orabooster-download/releases/tag/v3.13.0 |
